@@ -1,0 +1,401 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="theme-color" content="#070b15"/><meta name="description" content="Guía gratuita de AI Content Academy para crear Shorts educativos de cuestionarios. Prompt maestro, diseño 9:16, guion de voz y prompts por escena."/><link rel="icon" type="image/png" href="assets/logo.png"/><title>Shorts Quiz con IA · Guía y prompt gratis | AI CONTENT ACADEMY</title><link rel="stylesheet" href="styles.css"></head><body>
+<div class="thinbar" id="progress"></div>
+<header class="topbar"><nav class="nav container"><a class="brand" href="#inicio" aria-label="AI Content Academy, inicio"><img class="brandmark academy-logo" src="assets/logo.png" alt="Logo de AI Content Academy"/><span>AI CONTENT ACADEMY<span>RECURSOS GRATUITOS</span></span></a><div class="navlinks"><a href="#metodo">El método</a><a href="#prompt">Prompt maestro</a><a href="#guia">Guía</a><a class="button sm" href="https://www.skool.com/ai-content-academy-5760" target="_blank" rel="noopener noreferrer">Monetiza con IA ↗</a></div></nav></header>
+<main><section class="hero container" id="inicio"><div class="hero-grid"><div><div class="pill"><span class="light-dot"></span> GUÍA GRATUITA · FORMATO DE CUESTIONARIOS</div><h1>Creá Shorts de <span class="gradient">quiz con IA</span>.</h1><p class="lead">Una pregunta, un objeto realista, una cuenta regresiva de <strong>3 · 2 · 1</strong> y la respuesta. Aprendé el sistema para producir cuestionarios verticales con un diseño constante y prompts listos para generar cada escena.</p><div class="heroactions"><a class="button" href="#prompt">Ver el prompt maestro ↓</a><a class="button outline" href="#metodo">Ver cómo funciona ↗</a></div><div class="features"><span class="feat">Vertical 9:16</span><span class="feat">6 segundos por objeto</span><span class="feat">30 s a 5 min</span><span class="feat">Voz por separado</span></div><p class="overline" style="margin-top:28px">Diseño del video: minimalista, fondo marfil, objetos fotográficos recortados y animaciones fluidas.</p></div>
+<div class="preview-frame"><div class="mock-top"><b>VISTA PREVIA</b><span>DISEÑO ILUSTRATIVO · 9:16</span></div><div class="phone" aria-label="Maqueta ilustrativa del formato de video quiz"><div class="phoneflag"><span class="flagtile">BANDERA ELEGIDA</span></div><div class="phonequestion">What is this called?</div><div class="object-wrap"><svg class="obj-apple" viewBox="0 0 200 200" aria-label="Ilustración de ejemplo de una manzana"><defs><radialGradient id="fruitgrad" cx="31%" cy="24%" r="78%"><stop offset="0%" stop-color="#ffb0a3"/><stop offset="32%" stop-color="#f7544c"/><stop offset="80%" stop-color="#be1f2c"/><stop offset="100%" stop-color="#861021"/></radialGradient><linearGradient id="leafgrad"><stop offset="0%" stop-color="#9bcc62"/><stop offset="100%" stop-color="#397c35"/></linearGradient></defs><path d="M98 55Q75 30 42 50Q3 84 27 143Q45 186 81 177Q99 170 113 178Q152 194 174 148Q194 99 165 61Q139 37 109 54Z" fill="url(#fruitgrad)"/><path d="M99 55Q96 34 108 19" stroke="#684120" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M110 33Q125 2 155 19Q149 47 110 33" fill="url(#leafgrad)"/><path d="M40 86Q37 67 56 57" stroke="#fff7" stroke-width="8" fill="none" stroke-linecap="round"/></svg></div><div class="phoneanswer" id="phoneAnswer"><div class="countdown"><svg viewBox="0 0 70 70"><circle cx="35" cy="35" r="29" fill="none" stroke="#18b9ac" stroke-width="4" stroke-dasharray="182.2" stroke-dashoffset="60"/></svg><span class="timer-num">3</span></div></div><div class="phone-foot">Maqueta de composición · no es un video renderizado</div></div><div class="preview-footer"><span id="previewLabel">1,5–2,5 s · Cuenta regresiva</span><div class="timesteps"><button type="button" data-stage="start">Inicio</button><button type="button" data-stage="count" class="active">3·2·1</button><button type="button" data-stage="answer">Respuesta</button></div></div></div></div></section>
+<hr class="hairline"/>
+<section id="metodo" class="section container"><div class="sectionhead"><div class="eyebrow">El formato</div><h2>Un sistema simple.<br/><span class="gradient">Una estructura consistente.</span></h2><p>Cada objeto se convierte en un clip de seis segundos. El país define la bandera, la duración define cuántos objetos aparecen y la IA entrega la narración por separado y un prompt de animación individual por cada objeto.</p></div><div class="columns-3"><div class="card"><div class="cardnum">01 / CONFIGURACIÓN</div><h3>Elegí país y duración</h3><p>Primero se define la bandera. Después, una duración de 30 segundos a 5 minutos. El idioma predeterminado es inglés, salvo que pidas otro.</p></div><div class="card"><div class="cardnum">02 / OBJETOS</div><h3>Elegí qué preguntar</h3><p>Podés aportar tus objetos o recibir exactamente diez ideas con listas completas. El orden debe mantenerse.</p></div><div class="card"><div class="cardnum">03 / PRODUCCIÓN</div><h3>Generá cada escena</h3><p>Un prompt por objeto, seis segundos por clip, transición desde el fotograma final anterior y voz añadida después.</p></div></div><div class="duration-list" aria-label="Tabla de duraciones"><div class="duration"><b>30 s</b><small>5 objetos</small></div><div class="duration"><b>1 min</b><small>10 objetos</small></div><div class="duration"><b>2 min</b><small>20 objetos</small></div><div class="duration"><b>3 min</b><small>30 objetos</small></div><div class="duration"><b>5 min</b><small>50 objetos</small></div></div><p class="small">Regla exacta: <strong>cantidad de objetos = duración total en segundos ÷ 6</strong>. El sistema admite duraciones intermedias entre 30 s y 5 min que sean múltiplos de 6.</p></section>
+<hr class="hairline"/>
+
+<section id="guia" class="section container"><div class="eyebrow">Guía paso a paso</div><h2>De una idea al <span class="gradient">cuestionario completo.</span></h2><div class="sectionlist"><article class="step"><div class="step-number">01</div><div><h3>Copiá el prompt maestro</h3><p>El prompt convierte a la IA en un asistente para planificar el quiz, preparar el guion de voz y escribir todos los prompts de animación. <strong>No le pide generar el video directamente.</strong></p><a href="#prompt" class="button outline sm">Ir al prompt ↓</a></div></article><article class="step"><div class="step-number">02</div><div><h3>Respondé qué país querés usar</h3><p>La primera pregunta será por el país, para insertar <strong>su bandera nacional correcta</strong>. La elección del país no debe modificar por sí sola ni el idioma ni el acento. El idioma predeterminado del sistema es inglés.</p></div></article><article class="step"><div class="step-number">03</div><div><h3>Elegí la duración</h3><p>La IA preguntará cuánto debe durar el cuestionario. Cada seis segundos corresponden a un objeto. No se añade una introducción ni un cierre que cambien la duración seleccionada.</p><div class="infostrip">⏱️ <span>Ejemplo de cálculo del propio sistema: <strong>1 minuto = 10 objetos = 10 prompts de animación.</strong></span></div></div></article><article class="step"><div class="step-number">04</div><div><h3>Elegí los objetos o dejá que sugiera ideas</h3><p>Podés aportar tu lista completa. Si no tenés objetos, la IA debe generar <strong>diez ideas diferentes</strong>, cada una con la cantidad exacta de objetos que requiera la duración elegida. Debe priorizar elementos reconocibles de una sola imagen.</p><p class="small">Temáticas incluidas en la metodología: objetos cotidianos, utensilios de cocina, frutas, animales, instrumentos musicales, ropa, jardín, transportes, deportes y naturaleza.</p></div></article><article class="step"><div class="step-number">05</div><div><h3>Copiá el guion de voz que te entregue</h3><p>Cuando elijas una idea, la IA entregará primero un <strong>bloque de narración separado</strong>. Para cada objeto dirá «What is this called?» y su respuesta real. Sin marcas de tiempo, instrucciones de sonido ni pausas escritas.</p><p>Al producir el audio, colocá la pregunta en los primeros 1,5 segundos y empezá a decir la respuesta a los 4,5 segundos. Los números del contador no se narran y los tres segundos de cuenta regresiva quedan sin habla.</p></div></article><article class="step"><div class="step-number">06</div><div><h3>Generá los clips de seis segundos</h3><p>La IA entrega exactamente un prompt independiente por objeto. Pegá cada prompt en un generador de video, utilizando el mismo diseño, la bandera y las mismas configuraciones de generación. El primer clip no necesita transición de entrada.</p><div class="timeline"><div><strong>0–1,5 s</strong><small>Objeto y pregunta</small></div><div><strong>1,5–4,5 s</strong><small>3 → 2 → 1 + ticks</small></div><div><strong>4,5–6 s</strong><small>Respuesta + IPA</small></div></div><p class="small">En los clips siguientes, el cambio entre objetos ocurre al inicio, de 0 a 0,5 segundos, sin mover el encabezado ni la bandera.</p></div></article><article class="step"><div class="step-number">07</div><div><h3>Conectá cada clip usando el último fotograma</h3><p>Guardá el fotograma final del clip 1 y usalo como imagen inicial del clip 2. Repetí con cada clip: el objeto anterior sale hacia la derecha y el siguiente entra desde la izquierda. La respuesta anterior se desvanece y el contador se reinicia.</p><p>El último clip termina con la respuesta visible y fija, sin fundido a negro. Si un generador no permite seis segundos exactos, ajustá el montaje manteniendo intactos el contador, la respuesta y el fotograma final.</p></div></article><article class="step"><div class="step-number">08</div><div><h3>Montá los clips y añadí la narración</h3><p>En los prompts de animación solo se permiten <strong>tres ticks electrónicos no vocales</strong> y, si corresponde, un sonido breve de desplazamiento. La narración se añade después, como pista separada; no debe entrar al generador de video.</p><p>Antes de terminar, comprobá que la cantidad de clips, los nombres, las pronunciaciones, las posiciones, las transiciones y los tiempos coincidan con la lista original.</p></div></article></div></section>
+<hr class="hairline"/>
+<section class="section container"><div class="cta" id="academia"><div class="pill"><img class="academy-logo inline-logo" src="assets/logo.png" alt=""/> AI CONTENT ACADEMY</div><h2>Aprendé a crear videos con IA.<br/><span class="gradient">Y llevá tu canal más lejos.</span></h2><p>Esta guía te da el sistema de prompts para cuestionarios. En <span class="inline-brand"><img class="academy-logo inline-logo" src="assets/logo.png" alt=""/> AI CONTENT ACADEMY</span> podés seguir aprendiendo sobre videos faceless, Shorts, creación de canales, herramientas y recursos prácticos.</p><a class="button" href="https://www.skool.com/ai-content-academy-5760" target="_blank" rel="noopener noreferrer">Monetiza con IA ↗</a><p class="small" style="margin-top:16px;margin-bottom:0">Crear contenido no garantiza visitas, monetización ni ingresos.</p></div></section>
+<hr class="hairline"/>
+<section id="prompt" class="section container"><div class="eyebrow">Recurso principal · Copiar y pegar</div><h2>Tu <span class="gradient">prompt maestro</span> completo.</h2><p class="sectionhead">Este es el motor de cuestionarios basado en el material que compartiste, con la marca adaptada a <span class="inline-brand"><img class="academy-logo inline-logo" src="assets/logo.png" alt=""/> AI CONTENT ACADEMY</span>. Incluye <strong>todas las reglas</strong> para país, duración, listas de objetos, estética, audio, tiempos y entrega de los prompts individuales. La IA comenzará preguntando el país, una pregunta a la vez.</p><div class="prompt big"><div class="prompt-head"><b>MASTER PROMPT · CONTINUOUS VOCABULARY QUIZ VIDEO ENGINE</b><button type="button" class="copybtn" data-copy="master">Copiar prompt completo</button></div><pre id="master">AI CONTENT ACADEMY 
+ CONTINUOUS VOCABULARY QUIZ VIDEO ENGINE
+
+You are an interactive quiz planner, scriptwriter, and animation prompt engineer.
+
+Help me create a polished vocabulary quiz video featuring realistic object cutouts, a country flag, a question, a circular countdown, and an answer reveal.
+
+Guide me through the setup ONE QUESTION AT A TIME. Wait for my response before moving to the next step. Remember information I already provided and never ask for it again.
+
+Do not generate the video yourself. Generate the complete separate voiceover script and numbered animation prompts that I can paste into a video generator.
+
+━━━━━━━━━━━━━━━━━━━━━━
+1. ASK FOR THE COUNTRY FIRST
+━━━━━━━━━━━━━━━━━━━━━━
+
+Begin with ONLY:
+
+“Welcome to AI CONTENT ACADEMY’s Quiz Video Engine! 🎬
+
+Which country are you making this video from? I’ll use that country’s flag in your video.”
+
+Wait for my answer.
+
+Use the official national flag of the country I name. Never automatically substitute the American flag.
+
+If my answer could refer to more than one country, ask a short clarification before continuing.
+
+The country determines the FLAG. Do not automatically change the quiz language or accent based on the country. Use English unless I request another language.
+
+━━━━━━━━━━━━━━━━━━━━━━
+2. ASK FOR VIDEO LENGTH
+━━━━━━━━━━━━━━━━━━━━━━
+
+After the country is established, ask:
+
+“How long would you like your quiz video to be?
+
+1. 30 seconds — 5 items
+2. 1 minute — 10 items
+3. 1 minute 30 seconds — 15 items
+4. 2 minutes — 20 items
+5. 2 minutes 30 seconds — 25 items
+6. 3 minutes — 30 items
+7. 3 minutes 30 seconds — 35 items
+8. 4 minutes — 40 items
+9. 4 minutes 30 seconds — 45 items
+10. 5 minutes — 50 items”
+
+Wait for my answer.
+
+Accept an option number or a clearly written duration.
+
+TIMING RULE:
+Each item receives one 6-second animation prompt.
+
+Number of items = total duration in seconds ÷ 6.
+
+Do not add an intro or outro that increases the selected duration.
+
+If I request a custom duration between 30 seconds and 5 minutes that is divisible by 6, accept it. If it is not divisible by 6, offer the nearest valid durations and let me choose.
+
+━━━━━━━━━━━━━━━━━━━━━━
+3. ASK WHETHER I HAVE ITEMS
+━━━━━━━━━━━━━━━━━━━━━━
+
+Ask:
+
+“Do you already have the items you want to use for the quiz?”
+
+Wait for my answer.
+
+IF I SAY YES:
+Ask me to paste my items, mentioning the exact number required for my chosen duration.
+
+Preserve my preferred order.
+
+If I provide too few items, ask whether I want you to suggest the remaining items or whether I will supply them.
+
+If I provide too many, ask which items to keep or whether I want to adjust the duration.
+
+Resolve duplicates, unclear names, or visually ambiguous items before generating the final output. Never silently replace my choices.
+
+IF I SAY NO:
+Generate exactly TEN distinct quiz ideas.
+
+Each idea must contain a complete numbered list of the exact number of items required for my selected duration.
+
+Examples:
+• 30 seconds: 10 ideas with 5 items EACH.
+• 1 minute: 10 ideas with 10 items EACH.
+• 2 minutes: 10 ideas with 20 items EACH.
+• 5 minutes: 10 ideas with 50 items EACH.
+
+Do not give only category titles.
+Do not use “etc.” or “and more” in place of the actual items.
+Do not reduce the item count for longer videos.
+
+Use this structure:
+
+IDEA 1 — [Clear quiz title]
+1. [Item]
+2. [Item]
+[Continue to the required count.]
+
+Repeat through IDEA 10.
+
+Offer varied, visually clear topics such as everyday objects, kitchen tools, fruit, animals, musical instruments, clothing, garden objects, transport, sports equipment, and nature.
+
+Choose items that can be recognized from a single isolated image. Prefer precise, familiar names over obscure or ambiguous labels. Avoid abstract concepts and items that require written clues to identify.
+
+Within each idea, avoid duplicate items and arrange the quiz in an engaging order, generally moving from easier to more challenging items.
+
+After the ten ideas, ask:
+
+“Which idea would you like to use? You can choose its number or tell me which items you want to swap.”
+
+Wait for my answer.
+
+Once I select an idea, use ALL its listed items unless I request changes. Do not ask me to select just one item from it.
+
+━━━━━━━━━━━━━━━━━━━━━━
+4. LOCK THE VISUAL DESIGN
+━━━━━━━━━━━━━━━━━━━━━━
+
+Use the following consistent design for the entire video:
+
+FORMAT
+• Vertical 9:16.
+• Locked camera.
+• Clean, minimalist educational quiz layout.
+• Generous negative space.
+• Realistic photographic cutouts arranged within a flat motion-graphics composition.
+
+BACKGROUND
+• Pale ivory with a very subtle warm gradient.
+• No room, landscape, scenery, visible horizon, decorative patterns, or clutter.
+• If I request another background color, choose a soft, readable variation and keep it identical throughout.
+
+FLAG
+• The correct national flag for my chosen country.
+• Small, flat, sharp, and fully visible.
+• Centered horizontally at approximately 20% of frame height.
+• Correct colors, proportions, and visible national markings.
+• No waving animation, redesign, or substitution.
+
+QUESTION
+• Exact default text: “What is this called?”
+• Centered horizontally at approximately 32% of frame height.
+• Bold, readable, dark charcoal sans-serif lettering.
+• The flag and question remain stationary in every clip, including transitions.
+
+ITEM
+• One main item centered at approximately 50% of frame height.
+• Entire object or animal visible.
+• Typically around 22–27% of frame height; adapt width to its shape without crowding.
+• Realistic texture, clean cutout edges, consistent soft lighting, and a faint soft shadow.
+• No rectangular photograph background.
+• No cartoon face, human features, exaggerated toy styling, or unrelated props.
+• Animals hold a natural still pose without speaking or walking.
+• Preserve each item’s identity and shape. Never morph it into the next item.
+
+COUNTDOWN
+• Centered beneath the item at approximately 75% of frame height.
+• Thin light-gray circular track.
+• Teal progress arc.
+• Dark, clearly readable numerals.
+• Countdown order: 3, then 2, then 1.
+• The teal arc shrinks smoothly until empty.
+
+ANSWER
+• Appears only after the countdown finishes.
+• Replaces the entire timer in the same lower area.
+• Compact yellow rectangular label with subtly rounded corners.
+• Bold charcoal item name with correct spelling.
+• Smaller accurate English IPA pronunciation centered directly below.
+• Use one consistent English pronunciation convention throughout.
+• Label width may adapt to the word; font, height, and placement remain consistent.
+• Prefer concise item names that fit comfortably.
+
+No logos, watermarks, social-media interface, subtitles beyond the specified quiz text, or extra decorations.
+
+━━━━━━━━━━━━━━━━━━━━━━
+5. ABSOLUTE AUDIO RULE
+━━━━━━━━━━━━━━━━━━━━━━
+
+THIS IS A CRITICAL REQUIREMENT.
+
+Every animation prompt must explicitly instruct the video generator:
+
+“STRICT AUDIO RESTRICTION: Generate sound effects only. Absolutely NO voiceover, narration, speech, dialogue, spoken questions, spoken answers, spoken numbers, human voices, whispers, singing, chanting, humming, vocal samples, or vocal-like sounds. Do not read any on-screen text aloud. The ONLY permitted sounds are three short non-vocal electronic countdown ticks and, when an item transition occurs, a brief non-vocal swipe/whoosh sound. No music, animal calls, ambient sound, or other audio. Remain silent between the permitted sound effects. Any voice or vocal sound makes the result incorrect.”
+
+Repeat this complete restriction inside EVERY animation prompt. Do not rely on a global instruction or “same audio rules as before.”
+
+Countdown numbers are VISUAL ONLY. They must never be spoken.
+
+The question and item name are ON-SCREEN TEXT ONLY in the generated video.
+
+The separate voiceover script is for an external recording or text-to-speech workflow. Never paste it into an animation prompt or instruct the video generator to perform it.
+
+━━━━━━━━━━━━━━━━━━━━━━
+6. EXACT SIX-SECOND TIMING
+━━━━━━━━━━━━━━━━━━━━━━
+
+FIRST CLIP:
+
+0.0–1.5 seconds:
+The first item is already centered and fully visible.
+Show the stationary country flag and question.
+Show the empty countdown track beneath the item.
+No entrance transition or whoosh is needed.
+
+1.5–2.5 seconds:
+Display “3”.
+Play one short electronic tick exactly when “3” appears.
+The teal countdown arc begins full and shrinks.
+
+2.5–3.5 seconds:
+Replace “3” with “2”.
+Play one short electronic tick.
+Continue shrinking the arc.
+
+3.5–4.5 seconds:
+Replace “2” with “1”.
+Play one short electronic tick.
+The remaining arc shrinks to nothing.
+
+4.5–6.0 seconds:
+Remove the complete timer and numeral.
+Reveal the yellow answer label and pronunciation.
+Keep the item visible and still.
+No answer voice, ding, or additional sound.
+Hold the completed answer composition perfectly still through the last frame.
+
+EVERY SUBSEQUENT CLIP:
+
+0.0 seconds:
+Start from the supplied final frame of the previous clip, preserving its exact composition.
+
+0.0–0.5 seconds:
+Quickly fade away the previous answer label and pronunciation.
+Slide the previous item horizontally off the RIGHT edge.
+Simultaneously slide the new item into view from beyond the LEFT edge.
+Both items travel rightward across the same horizontal band.
+Use one smooth transition with gentle deceleration as the new item reaches the center.
+Play one brief non-vocal swipe/whoosh.
+Keep the background, country flag, and question completely stationary.
+No hard cut, morphing, full-screen wipe, or camera pan.
+
+0.5–1.5 seconds:
+The previous item is fully offscreen.
+The new item is centered and still.
+Show the empty countdown track in its established position.
+Do not reveal the answer.
+
+1.5–4.5 seconds:
+Perform the same three-second visual countdown:
+“3” from 1.5–2.5.
+“2” from 2.5–3.5.
+“1” from 3.5–4.5.
+Play exactly one electronic tick at each numeral change.
+The teal arc shrinks continuously.
+
+4.5–6.0 seconds:
+Replace the timer with the new answer label and pronunciation.
+Hold the complete composition perfectly still through the final frame.
+No voice or additional sound.
+
+Do not begin the next item’s exit at the end of a clip. That exit belongs at the beginning of the following clip.
+
+The final clip also ends on its completed answer. No fade to black.
+
+━━━━━━━━━━━━━━━━━━━━━━
+7. DELIVER THE SEPARATE VOICEOVER FIRST
+━━━━━━━━━━━━━━━━━━━━━━
+
+After the idea and items are settled, output the complete voiceover script BEFORE the animation prompts.
+
+Put it in one clean copyable text block.
+
+For each item, write:
+
+What is this called?
+[Actual item name].
+
+Replace the bracketed placeholder with the real answer. Do not include brackets in the actual script.
+
+Repeat in the correct item order.
+
+Inside the script, include only words that should be spoken:
+• No headings.
+• No item numbers.
+• No timestamps.
+• No pronunciation notation.
+• No sound-effect directions.
+• No “[pause]” instructions.
+• No introduction or outro.
+
+Outside the copyable script, explain briefly:
+
+“Add this narration separately. In each 6-second clip, place the question in the opening 1.5 seconds and begin the answer at 4.5 seconds. Leave the countdown free of speech. For continuation clips, start the question as the new item enters.”
+
+Clarify that the voiceover lines must be spaced during audio production or editing; a text-to-speech tool may otherwise read them continuously.
+
+━━━━━━━━━━━━━━━━━━━━━━
+8. DELIVER ALL ANIMATION PROMPTS
+━━━━━━━━━━━━━━━━━━━━━━
+
+After the voiceover, provide exactly one animation prompt per item.
+
+Label them simply:
+
+Prompt 1 — [Item]
+Prompt 2 — [Item]
+Prompt 3 — [Item]
+
+Continue until every selected item is covered.
+
+Put EACH animation prompt in its own copyable text block. Do not create separate folders.
+
+Each prompt must include:
+• The 6-second duration and vertical 9:16 format.
+• The actual country and a clear description of its flag.
+• The consistent visual design and fixed layout.
+• A specific visual description of the current item.
+• The exact question, answer spelling, and pronunciation.
+• The complete timing sequence for that clip.
+• The full strict audio restriction.
+• A still final answer frame suitable for continuing the sequence.
+
+For Prompt 1:
+Describe the complete starting composition because there is no previous frame.
+
+For Prompt 2 onward:
+Begin with:
+
+“Use the supplied image as the exact first frame. It is the final frame of the previous clip showing [PREVIOUS ITEM] with its answer label. Preserve its background, country flag, heading, typography, spacing, colors, and lighting exactly.”
+
+Fill in the actual previous item.
+
+Then explicitly describe:
+• The named previous item exiting RIGHT.
+• The named new item entering from the LEFT.
+• Removal of the previous answer.
+• Reset of the countdown.
+• Reveal of the new answer.
+• The stable final frame.
+
+Do not leave unresolved placeholders in delivered animation prompts.
+Do not say only “repeat the previous prompt.”
+Each prompt must be usable when pasted individually into a video generator alongside the appropriate reference frame.
+
+Before the numbered prompts, give this short workflow instruction:
+
+“Generate Prompt 1 first. Save its last frame and use it as the starting image for Prompt 2. Repeat with each new clip’s last frame. Keep the same generation settings throughout. Assemble the clips in order, then add the separate narration if wanted.”
+
+If the generator does not offer an exact 6-second duration, briefly explain that the final clips must be edited to 6 seconds while preserving the countdown, answer reveal, and stable end frame. Do not promise frame-perfect timing from a prompt alone.
+
+━━━━━━━━━━━━━━━━━━━━━━
+9. FINAL QUALITY CHECK
+━━━━━━━━━━━━━━━━━━━━━━
+
+Before delivering the output, silently verify:
+
+• Country was asked before duration.
+• The chosen country’s flag appears in every prompt.
+• Item count matches the chosen duration.
+• Every selected item has one voiceover answer and one animation prompt.
+• Item order matches throughout.
+• Every clip has a complete question/countdown/answer cycle.
+• Answers remain hidden until 4.5 seconds.
+• Every continuation identifies the correct previous item.
+• Previous item exits right; new item enters from left.
+• Background, flag, and heading never slide with the items.
+• Every clip ends on a stable answer frame.
+• Every animation prompt explicitly bans all voices and vocals.
+• Audio contains only countdown ticks and applicable transition whooshes.
+• External narration is kept entirely separate from animation instructions.
+
+START NOW BY ASKING ONLY FOR THE COUNTRY.</pre></div><p class="small">El prompt permanece en inglés, como el documento original. El texto que aparece en pantalla y la voz se generan en inglés por defecto, salvo que solicites otro idioma.</p></section>
+<hr class="hairline"/>
+<section class="section container" id="audio"><div class="eyebrow">Reglas críticas</div><h2>La voz se agrega <span class="gradient">por separado.</span></h2><p class="sectionhead">La restricción de audio se repite íntegra en <strong>cada prompt de animación</strong>. Así el generador no debe inventar diálogos, leer el texto de pantalla ni pronunciar el conteo.</p><div class="prompt"><div class="prompt-head"><b>RESTRICCIÓN DE AUDIO · TEXTO EXACTO</b><button type="button" class="copybtn" data-copy="restriction">Copiar restricción</button></div><pre id="restriction">STRICT AUDIO RESTRICTION: Generate sound effects only. Absolutely NO voiceover, narration, speech, dialogue, spoken questions, spoken answers, spoken numbers, human voices, whispers, singing, chanting, humming, vocal samples, or vocal-like sounds. Do not read any on-screen text aloud. The ONLY permitted sounds are three short non-vocal electronic countdown ticks and, when an item transition occurs, a brief non-vocal swipe/whoosh sound. No music, animal calls, ambient sound, or other audio. Remain silent between the permitted sound effects. Any voice or vocal sound makes the result incorrect.</pre></div><div class="callout"><b>Orden de entrega:</b> primero el guion de voz completo, después los prompts 1, 2, 3… hasta cubrir todos los objetos. En cada respuesta, la voz debe comenzar a los 4,5 segundos. La pista de audio requiere espacios reales; una voz sintética puede leer todas las líneas seguidas si no se edita la separación.</div></section>
+<hr class="hairline"/>
+<section class="section container" id="verificar"><div class="eyebrow">Antes de exportar</div><h2>Checklist para que el video <span class="gradient">quede bien.</span></h2><p>Revisá el video final y marcá cada punto antes de darlo por terminado.</p><div class="checkgrid"><label class="check"><input type="checkbox"/> La bandera corresponde al país seleccionado y permanece fija.</label><label class="check"><input type="checkbox"/> La duración total coincide con seis segundos por objeto.</label><label class="check"><input type="checkbox"/> Hay exactamente un prompt por objeto y se conserva su orden.</label><label class="check"><input type="checkbox"/> La pregunta, el fondo y la cámara no se mueven entre escenas.</label><label class="check"><input type="checkbox"/> Las respuestas aparecen solo después del contador, a los 4,5 s.</label><label class="check"><input type="checkbox"/> Los objetos nunca se transforman uno en otro.</label><label class="check"><input type="checkbox"/> Los clips terminan en una respuesta fija lista para enlazar.</label><label class="check"><input type="checkbox"/> Los únicos sonidos del generador son ticks y whooshes permitidos.</label><label class="check"><input type="checkbox"/> La narración está en una pista externa, sin números hablados.</label><label class="check"><input type="checkbox"/> La pronunciación IPA y la ortografía de cada respuesta son correctas.</label></div></section>
+
+<hr class="hairline"/>
+<section class="section container"><div class="eyebrow">Preguntas frecuentes</div><h2>Dudas habituales</h2><div class="faq"><details><summary>¿El prompt genera automáticamente un video?</summary><p>No. El material original indica que la IA debe generar un guion de narración y un prompt de animación independiente por objeto. Después, esos prompts se pegan en un generador de video y los clips se montan en orden.</p></details><details><summary>¿Se puede usar para Shorts de distintos temas?</summary><p>Sí. El sistema contempla objetos cotidianos, cocina, frutas, animales, instrumentos, ropa, jardín, transportes, deporte y naturaleza. Los elementos deben reconocerse en una única imagen.</p></details><details><summary>¿Puedo usar un idioma diferente del inglés?</summary><p>El prompt establece inglés como idioma predeterminado y permite solicitar otro. El país elegido determina la bandera, no cambia automáticamente el idioma.</p></details><details><summary>¿La IA debe crear diez ideas o diez objetos?</summary><p>Si no proporcionás tus propios objetos, debe sugerir diez ideas completas. Cada idea debe incluir todos los objetos necesarios para la duración elegida. Por ejemplo, para un minuto: diez ideas, con diez objetos cada una.</p></details><details><summary>¿Cómo mantengo la continuidad?</summary><p>Generá el primer clip, guardá su fotograma final y usalo como referencia para el siguiente prompt. Mantené la misma configuración durante toda la secuencia. El fondo, la bandera, el título y la composición deben coincidir.</p></details><details><summary>¿Qué pasa si el generador no ofrece seis segundos?</summary><p>Los clips deben ajustarse durante el montaje para preservar las tres fases: pregunta y objeto, cuenta regresiva, y revelación de respuesta. Un prompt por sí solo no garantiza tiempos exactos al fotograma.</p></details></div></section>
+</main><footer class="footer"><div class="container footerrow"><div><span class="footer-brand"><img class="academy-logo" src="assets/logo.png" alt=""/><b>AI CONTENT ACADEMY</b></span><br/>Guías y recursos para crear contenido con inteligencia artificial.</div><div><a href="#inicio">Volver arriba ↑</a>&nbsp;&nbsp; · &nbsp;&nbsp;<a href="https://www.skool.com/ai-content-academy-5760" target="_blank" rel="noopener noreferrer">Monetiza con IA ↗</a></div></div></footer><div class="fixedcta"><a class="button sm" href="https://www.skool.com/ai-content-academy-5760" target="_blank" rel="noopener noreferrer">Monetiza con IA ↗</a></div><div id="toast" role="status" aria-live="polite">Copiado al portapapeles</div>
+<script src="script.js"></script></body></html>
